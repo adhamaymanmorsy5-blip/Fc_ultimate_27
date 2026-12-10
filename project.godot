@@ -1,0 +1,13 @@
+; FC ULTIMATE 27 - Godot 4.3 prototype
+config_version=5
+
+[application]
+config/name="FC ULTIMATE 27"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.025, 0.12, 0.055, 1)
